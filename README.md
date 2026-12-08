@@ -1,1 +1,1 @@
-# Generative-AI
+# Generative-AIA comprehensive collection of Generative AI concepts, tutorials, practical implementations, and hands-on projects using Python and modern AI technologies. Covers Large Language Models (LLMs), Prompt Engineering, Retrieval-Augmented Generation (RAG), LangChain, AI Agents, Transformers, Embeddings, Vector Databases, and Generative AI applications. Designed to explore and build intelligent AI-powered solutions through practical examples and real-world projects.
