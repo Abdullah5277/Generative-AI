@@ -1,0 +1,34 @@
+# LangChain core
+langchain
+langchain-core
+langchain-community
+langchain-classic
+
+# Model provider integrations
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+langchain-groq
+langchain-huggingface
+langchain-ollama
+langchain-cohere
+langchain-mistralai
+langchain-fireworks
+langchain-together
+
+# Hugging Face / local models
+huggingface-hub
+transformers
+sentence-transformers
+accelerate
+torch
+
+# Embeddings and vector databases
+faiss-cpu
+chromadb
+
+# Environment variables and utilities
+python-dotenv
+pydantic
+requests
+
