@@ -1,0 +1,157 @@
+Definition of LangChain is a basic part of LangChain that is used in almost every AI application.
+Without Definition of LangChain, a LangChain application remains incomplete and the model cannot work properly.
+Learning Definition of LangChain helps you understand where data comes from and where the answer goes.
+The best way to remember Definition of LangChain is to run its practical code and see the result yourself.
+A small mistake in Definition of LangChain can cause a big error, so you should read it carefully.
+By using Definition of LangChain, you can make your application smarter, faster and more useful.
+Once you understand Definition of LangChain, all the other concepts of LangChain become easy.
+Definition of LangChain is often asked in viva and exams, so you should remember its definition.
+With the help of Definition of LangChain, you can build a chatbot, a RAG app and an AI agent.
+Write Definition of LangChain in your notebook so you can revise it whenever you forget it.
+What is an LLM is a basic part of LangChain that is used in almost every AI application.
+Without What is an LLM, a LangChain application remains incomplete and the model cannot work properly.
+Learning What is an LLM helps you understand where data comes from and where the answer goes.
+The best way to remember What is an LLM is to run its practical code and see the result yourself.
+A small mistake in What is an LLM can cause a big error, so you should read it carefully.
+By using What is an LLM, you can make your application smarter, faster and more useful.
+Once you understand What is an LLM, all the other concepts of LangChain become easy.
+What is an LLM is often asked in viva and exams, so you should remember its definition.
+With the help of What is an LLM, you can build a chatbot, a RAG app and an AI agent.
+Write What is an LLM in your notebook so you can revise it whenever you forget it.
+Why LangChain was created is a basic part of LangChain that is used in almost every AI application.
+Without Why LangChain was created, a LangChain application remains incomplete and the model cannot work properly.
+Learning Why LangChain was created helps you understand where data comes from and where the answer goes.
+The best way to remember Why LangChain was created is to run its practical code and see the result yourself.
+A small mistake in Why LangChain was created can cause a big error, so you should read it carefully.
+By using Why LangChain was created, you can make your application smarter, faster and more useful.
+Once you understand Why LangChain was created, all the other concepts of LangChain become easy.
+Why LangChain was created is often asked in viva and exams, so you should remember its definition.
+With the help of Why LangChain was created, you can build a chatbot, a RAG app and an AI agent.
+Write Why LangChain was created in your notebook so you can revise it whenever you forget it.
+ChatModel is a basic part of LangChain that is used in almost every AI application.
+Without ChatModel, a LangChain application remains incomplete and the model cannot work properly.
+Learning ChatModel helps you understand where data comes from and where the answer goes.
+The best way to remember ChatModel is to run its practical code and see the result yourself.
+A small mistake in ChatModel can cause a big error, so you should read it carefully.
+By using ChatModel, you can make your application smarter, faster and more useful.
+Once you understand ChatModel, all the other concepts of LangChain become easy.
+ChatModel is often asked in viva and exams, so you should remember its definition.
+With the help of ChatModel, you can build a chatbot, a RAG app and an AI agent.
+Write ChatModel in your notebook so you can revise it whenever you forget it.
+PromptTemplate is a basic part of LangChain that is used in almost every AI application.
+Without PromptTemplate, a LangChain application remains incomplete and the model cannot work properly.
+Learning PromptTemplate helps you understand where data comes from and where the answer goes.
+The best way to remember PromptTemplate is to run its practical code and see the result yourself.
+A small mistake in PromptTemplate can cause a big error, so you should read it carefully.
+By using PromptTemplate, you can make your application smarter, faster and more useful.
+Once you understand PromptTemplate, all the other concepts of LangChain become easy.
+PromptTemplate is often asked in viva and exams, so you should remember its definition.
+With the help of PromptTemplate, you can build a chatbot, a RAG app and an AI agent.
+Write PromptTemplate in your notebook so you can revise it whenever you forget it.
+Chain and LCEL is a basic part of LangChain that is used in almost every AI application.
+Without Chain and LCEL, a LangChain application remains incomplete and the model cannot work properly.
+Learning Chain and LCEL helps you understand where data comes from and where the answer goes.
+The best way to remember Chain and LCEL is to run its practical code and see the result yourself.
+A small mistake in Chain and LCEL can cause a big error, so you should read it carefully.
+By using Chain and LCEL, you can make your application smarter, faster and more useful.
+Once you understand Chain and LCEL, all the other concepts of LangChain become easy.
+Chain and LCEL is often asked in viva and exams, so you should remember its definition.
+With the help of Chain and LCEL, you can build a chatbot, a RAG app and an AI agent.
+Write Chain and LCEL in your notebook so you can revise it whenever you forget it.
+OutputParser is a basic part of LangChain that is used in almost every AI application.
+Without OutputParser, a LangChain application remains incomplete and the model cannot work properly.
+Learning OutputParser helps you understand where data comes from and where the answer goes.
+The best way to remember OutputParser is to run its practical code and see the result yourself.
+A small mistake in OutputParser can cause a big error, so you should read it carefully.
+By using OutputParser, you can make your application smarter, faster and more useful.
+Once you understand OutputParser, all the other concepts of LangChain become easy.
+OutputParser is often asked in viva and exams, so you should remember its definition.
+With the help of OutputParser, you can build a chatbot, a RAG app and an AI agent.
+Write OutputParser in your notebook so you can revise it whenever you forget it.
+
+API Key and .env file is a basic part of LangChain that is used in almost every AI application.
+Without API Key and .env file, a LangChain application remains incomplete and the model cannot work properly.
+Learning API Key and .env file helps you understand where data comes from and where the answer goes.
+The best way to remember API Key and .env file is to run its practical code and see the result yourself.
+A small mistake in API Key and .env file can cause a big error, so you should read it carefully.
+By using API Key and .env file, you can make your application smarter, faster and more useful.
+Once you understand API Key and .env file, all the other concepts of LangChain become easy.
+API Key and .env file is often asked in viva and exams, so you should remember its definition.
+With the help of API Key and .env file, you can build a chatbot, a RAG app and an AI agent.
+Write API Key and .env file in your notebook so you can revise it whenever you forget it.
+
+PARAGRAPH 2 - WORKING, RAG AND PROJECTS OF LANGCHAIN (100 LINES)
+
+Document Loader is a basic part of LangChain that is used in almost every AI application.
+Without Document Loader, a LangChain application remains incomplete and the model cannot work properly.
+Learning Document Loader helps you understand where data comes from and where the answer goes.
+The best way to remember Document Loader is to run its practical code and see the result yourself.
+A small mistake in Document Loader can cause a big error, so you should read it carefully.
+By using Document Loader, you can make your application smarter, faster and more useful.
+Once you understand Document Loader, all the other concepts of LangChain become easy.
+Document Loader is often asked in viva and exams, so you should remember its definition.
+With the help of Document Loader, you can build a chatbot, a RAG app and an AI agent.
+Write Document Loader in your notebook so you can revise it whenever you forget it.
+Text Splitting is a basic part of LangChain that is used in almost every AI application.
+Without Text Splitting, a LangChain application remains incomplete and the model cannot work properly.
+Learning Text Splitting helps you understand where data comes from and where the answer goes.
+The best way to remember Text Splitting is to run its practical code and see the result yourself.
+A small mistake in Text Splitting can cause a big error, so you should read it carefully.
+By using Text Splitting, you can make your application smarter, faster and more useful.
+Once you understand Text Splitting, all the other concepts of LangChain become easy.
+Text Splitting is often asked in viva and exams, so you should remember its definition.
+With the help of Text Splitting, you can build a chatbot, a RAG app and an AI agent.
+Write Text Splitting in your notebook so you can revise it whenever you forget it.
+Embeddings is a basic part of LangChain that is used in almost every AI application.
+Without Embeddings, a LangChain application remains incomplete and the model cannot work properly.
+Learning Embeddings helps you understand where data comes from and where the answer goes.
+The best way to remember Embeddings is to run its practical code and see the result yourself.
+A small mistake in Embeddings can cause a big error, so you should read it carefully.
+By using Embeddings, you can make your application smarter, faster and more useful.
+Once you understand Embeddings, all the other concepts of LangChain become easy.
+Embeddings is often asked in viva and exams, so you should remember its definition.
+With the help of Embeddings, you can build a chatbot, a RAG app and an AI agent.
+Write Embeddings in your notebook so you can revise it whenever you forget it.
+VectorStore is a basic part of LangChain that is used in almost every AI application.
+Without VectorStore, a LangChain application remains incomplete and the model cannot work properly.
+Learning VectorStore helps you understand where data comes from and where the answer goes.
+The best way to remember VectorStore is to run its practical code and see the result yourself.
+A small mistake in VectorStore can cause a big error, so you should read it carefully.
+By using VectorStore, you can make your application smarter, faster and more useful.
+Once you understand VectorStore, all the other concepts of LangChain become easy.
+VectorStore is often asked in viva and exams, so you should remember its definition.
+With the help of VectorStore, you can build a chatbot, a RAG app and an AI agent.
+Write VectorStore in your notebook so you can revise it whenever you forget it.
+Retriever and RAG is a basic part of LangChain that is used in almost every AI application.
+Without Retriever and RAG, a LangChain application remains incomplete and the model cannot work properly.
+Learning Retriever and RAG helps you understand where data comes from and where the answer goes.
+The best way to remember Retriever and RAG is to run its practical code and see the result yourself.
+A small mistake in Retriever and RAG can cause a big error, so you should read it carefully.
+By using Retriever and RAG, you can make your application smarter, faster and more useful.
+Once you understand Retriever and RAG, all the other concepts of LangChain become easy.
+Retriever and RAG is often asked in viva and exams, so you should remember its definition.
+With the help of Retriever and RAG, you can build a chatbot, a RAG app and an AI agent.
+Write Retriever and RAG in your notebook so you can revise it whenever you forget it.
+Agent and Tools is a basic part of LangChain that is used in almost every AI application.
+Without Agent and Tools, a LangChain application remains incomplete and the model cannot work properly.
+Learning Agent and Tools helps you understand where data comes from and where the answer goes.
+The best way to remember Agent and Tools is to run its practical code and see the result yourself.
+A small mistake in Agent and Tools can cause a big error, so you should read it carefully.
+By using Agent and Tools, you can make your application smarter, faster and more useful.
+Once you understand Agent and Tools, all the other concepts of LangChain become easy.
+Agent and Tools is often asked in viva and exams, so you should remember its definition.
+With the help of Agent and Tools, you can build a chatbot, a RAG app and an AI agent.
+Write Agent and Tools in your notebook so you can revise it whenever you forget it.
+Groq and Mistral is a basic part of LangChain that is used in almost every AI application.
+Without Groq and Mistral, a LangChain application remains incomplete and the model cannot work properly.
+Learning Groq and Mistral helps you understand where data comes from and where the answer goes.
+The best way to remember Groq and Mistral is to run its practical code and see the result yourself.
+A small mistake in Groq and Mistral can cause a big error, so you should read it carefully.
+By using Groq and Mistral, you can make your application smarter, faster and more useful.
+Once you understand Groq and Mistral, all the other concepts of LangChain become easy.
+Groq and Mistral is often asked in viva and exams, so you should remember its definition.
+With the help of Groq and Mistral, you can build a chatbot, a RAG app and an AI agent.
+Write Groq and Mistral in your notebook so you can revise it whenever you forget it.
+Common Errors is a basic part of LangChain that is used in almost every AI application.
+Without Common Errors, a LangChain application remains incomplete and the model cannot work properly.
+Learning Common Errors helps you understand where data comes from and where the answer goes.
